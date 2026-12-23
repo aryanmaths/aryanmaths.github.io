@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monthly 12579 solution: A matrix identity that forces invertibility · Aryan Desai</title>
+<meta name="description" content="Problem 12579 of The American Mathematical Monthly, proposed by Andrei Vila and Robert Rogozsan, with a full solution. Let A and B be n-by-n complex matrices with n≥3 such that AB=BAⁿ⁻¹+I, where I is the n-by-n identity matrix. Prove that A is invertible.">
+<link rel="canonical" href="https://aryanmaths.github.io/problems/monthly-12579.html">
+<meta property="og:title" content="Monthly 12579 solution: A matrix identity that forces invertibility · Aryan Desai">
+<meta property="og:description" content="Problem 12579 of The American Mathematical Monthly, proposed by Andrei Vila and Robert Rogozsan, with a full solution. Let A and B be n-by-n complex matrices with n≥3 such that AB=BAⁿ⁻¹+I, where I is the n-by-n identity matrix. Prove that A is invertible.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aryanmaths.github.io/problems/monthly-12579.html">
+<meta property="og:site_name" content="Aryan Desai">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../katex/katex.min.css">
+<link rel="stylesheet" href="../style.css?v=33982336">
+</head>
+<body id="top" class="problem-page">
+<div class="page">
+<header class="topbar">
+  <a class="home" href="../">Aryan Desai</a>
+  <nav><a href="../#solutions" class="on">Solutions</a><a href="../index-of-problems.html">All problems</a><a href="../#proposals">Proposals</a><a href="../#papers">Papers</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav>
+</header>
+<article>
+  <header class="jhead">
+    <p class="eyebrow"><a href="../monthly.html">The American Mathematical Monthly</a> · Problem 12579</p>
+    <h1 class="ptitle1">A matrix identity that forces invertibility</h1>
+    <p class="lede">Proposed by Andrei Vila and Robert Rogozsan · Vol. 133, No. 1 · January 2026</p>
+  </header>
+  <h2 class="part">Problem</h2>
+  <div class="stmt solo"><p>Let <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span></span></span></span> be <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span>-by-<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> complex matrices with <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">n\ge3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7719em;vertical-align:-0.136em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span> such that <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><msup><mi>A</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>+</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">AB=BA^{n-1}+I</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mbin mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span></span></span></span>,</span> where <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi></mrow><annotation encoding="application/x-tex">I</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span></span></span></span> is the <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span>-by-<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> identity matrix. Prove that <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> is invertible.</p></div>
+  <h2 class="part">Solution</h2>
+  <p><a class="pdfbtn" href="../solutions/monthly-12579.pdf">Read the full solution (PDF)</a></p>
+</article>
+<nav class="pn">
+  <a href="monthly-12578.html">← 12578</a>
+  <a href="../monthly.html#monthly-12579">All The American Mathematical Monthly problems</a>
+  <a href="monthly-12580.html">12580 →</a>
+</nav>
+<footer><p>Updated 23 December 2026 · 435 solutions · <a href="#top">Back to top</a></p></footer>
+</div>
+<script src="../site.js?v=c7c346ad" defer></script>
+</body>
+</html>

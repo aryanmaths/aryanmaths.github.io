@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monthly 12644 solution: The best path through a 3× n grid · Aryan Desai</title>
+<meta name="description" content="Problem 12644 of The American Mathematical Monthly, proposed by Haoran Chen, with a full solution. In a 3-by-n grid, every cell contains +1 or -1, chosen uniformly at random. Let the random variable S denote the maximum sum of the numbers visited by a simple path that starts in column 1, moves up,…">
+<link rel="canonical" href="https://aryanmaths.github.io/problems/monthly-12644.html">
+<meta property="og:title" content="Monthly 12644 solution: The best path through a 3× n grid · Aryan Desai">
+<meta property="og:description" content="Problem 12644 of The American Mathematical Monthly, proposed by Haoran Chen, with a full solution. In a 3-by-n grid, every cell contains +1 or -1, chosen uniformly at random. Let the random variable S denote the maximum sum of the numbers visited by a simple path that starts in column 1, moves up,…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aryanmaths.github.io/problems/monthly-12644.html">
+<meta property="og:site_name" content="Aryan Desai">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../katex/katex.min.css">
+<link rel="stylesheet" href="../style.css?v=33982336">
+</head>
+<body id="top" class="problem-page">
+<div class="page">
+<header class="topbar">
+  <a class="home" href="../">Aryan Desai</a>
+  <nav><a href="../#solutions" class="on">Solutions</a><a href="../index-of-problems.html">All problems</a><a href="../#proposals">Proposals</a><a href="../#papers">Papers</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav>
+</header>
+<article>
+  <header class="jhead">
+    <p class="eyebrow"><a href="../monthly.html">The American Mathematical Monthly</a> · Problem 12644</p>
+    <h1 class="ptitle1">The best path through a <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">3\times n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> grid</h1>
+    <p class="lede">Proposed by Haoran Chen · Vol. 134, No. 1 · January 2027</p>
+  </header>
+  <h2 class="part">Problem</h2>
+  <div class="stmt solo"><p>In a <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn></mrow><annotation encoding="application/x-tex">3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span>-by-<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> grid, every cell contains <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">+1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">+</span><span class="mord">1</span></span></span></span> or <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">1</span></span></span></span>,</span> chosen uniformly at random. Let the random variable <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span></span></span></span> denote the maximum sum of the numbers visited by a simple path that starts in column <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>,</span> moves up, down, or right, and ends in column <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span>.</span> What is the expected value of <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span></span></span></span>,</span> in terms of <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span>?</span></p></div>
+  <h2 class="part">Solution</h2>
+  <p><a class="pdfbtn" href="../solutions/monthly-12644.pdf">Read the full solution (PDF)</a></p>
+</article>
+<nav class="pn">
+  <a href="monthly-12643.html">← 12643</a>
+  <a href="../monthly.html#monthly-12644">All The American Mathematical Monthly problems</a>
+  <a href="monthly-12645.html">12645 →</a>
+</nav>
+<footer><p>Updated 23 December 2026 · 435 solutions · <a href="#top">Back to top</a></p></footer>
+</div>
+<script src="../site.js?v=c7c346ad" defer></script>
+</body>
+</html>

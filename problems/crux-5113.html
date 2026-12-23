@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crux 5113 solution: A triangle inequality for complex numbers · Aryan Desai</title>
+<meta name="description" content="Problem 5113 of Crux Mathematicorum, proposed by Mihaela Berindeanu, with a full solution. Let u,v be complex numbers such that |u-v|≥ max (|u|,|v|), and let w be another complex number. Show that |u+v+w|≤|u-v+w|+|v-u+w|.">
+<link rel="canonical" href="https://aryanmaths.github.io/problems/crux-5113.html">
+<meta property="og:title" content="Crux 5113 solution: A triangle inequality for complex numbers · Aryan Desai">
+<meta property="og:description" content="Problem 5113 of Crux Mathematicorum, proposed by Mihaela Berindeanu, with a full solution. Let u,v be complex numbers such that |u-v|≥ max (|u|,|v|), and let w be another complex number. Show that |u+v+w|≤|u-v+w|+|v-u+w|.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aryanmaths.github.io/problems/crux-5113.html">
+<meta property="og:site_name" content="Aryan Desai">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../katex/katex.min.css">
+<link rel="stylesheet" href="../style.css?v=33982336">
+</head>
+<body id="top" class="problem-page">
+<div class="page">
+<header class="topbar">
+  <a class="home" href="../">Aryan Desai</a>
+  <nav><a href="../#solutions" class="on">Solutions</a><a href="../index-of-problems.html">All problems</a><a href="../#proposals">Proposals</a><a href="../#papers">Papers</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav>
+</header>
+<article>
+  <header class="jhead">
+    <p class="eyebrow"><a href="../crux.html">Crux Mathematicorum</a> · Problem 5113</p>
+    <h1 class="ptitle1">A triangle inequality for complex numbers</h1>
+    <p class="lede">Proposed by Mihaela Berindeanu · Problems · Vol. 52, No. 2</p>
+  </header>
+  <h2 class="part">Problem</h2>
+  <div class="stmt solo"><p>Let <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo separator="true">,</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u,v</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">u</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span></span></span></span> be complex numbers such that <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>u</mi><mo>−</mo><mi>v</mi><mi mathvariant="normal">∣</mi><mo>≥</mo><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi mathvariant="normal">∣</mi><mi>u</mi><mi mathvariant="normal">∣</mi><mo separator="true">,</mo><mi mathvariant="normal">∣</mi><mi>v</mi><mi mathvariant="normal">∣</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">|u-v|\ge\max(|u|,|v|)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∣</span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mord">∣</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">max</span><span class="mopen">(</span><span class="mord">∣</span><span class="mord mathnormal">u</span><span class="mord">∣</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∣</span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mord">∣</span><span class="mclose">)</span></span></span></span>,</span> and let <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi></mrow><annotation encoding="application/x-tex">w</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.02691em;">w</span></span></span></span> be another complex number. Show that <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>u</mi><mo>+</mo><mi>v</mi><mo>+</mo><mi>w</mi><mi mathvariant="normal">∣</mi><mo>≤</mo><mi mathvariant="normal">∣</mi><mi>u</mi><mo>−</mo><mi>v</mi><mo>+</mo><mi>w</mi><mi mathvariant="normal">∣</mi><mo>+</mo><mi mathvariant="normal">∣</mi><mi>v</mi><mo>−</mo><mi>u</mi><mo>+</mo><mi>w</mi><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">|u+v+w|\le|u-v+w|+|v-u+w|</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∣</span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02691em;">w</span><span class="mord">∣</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∣</span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02691em;">w</span><span class="mord">∣</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∣</span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02691em;">w</span><span class="mord">∣</span></span></span></span>.</span></p></div>
+  <h2 class="part">Solution</h2>
+  <p><a class="pdfbtn" href="../solutions/crux-5113.pdf">Read the full solution (PDF)</a></p>
+</article>
+<nav class="pn">
+  <a href="crux-5112.html">← 5112</a>
+  <a href="../crux.html#crux-5113">All Crux Mathematicorum problems</a>
+  <a href="crux-5114.html">5114 →</a>
+</nav>
+<footer><p>Updated 23 December 2026 · 435 solutions · <a href="#top">Back to top</a></p></footer>
+</div>
+<script src="../site.js?v=c7c346ad" defer></script>
+</body>
+</html>

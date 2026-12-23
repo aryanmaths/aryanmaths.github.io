@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaceta RSME 545 solution: A mixtilinear circle and the incenter · Aryan Desai</title>
+<meta name="description" content="Problem 545 of La Gaceta de la RSME, proposed by Miquel Amengual Covas, with a full solution. A circle tangent to the sides AB and AC of triangle ABC at P and Q is internally tangent to the circumcircle of ABC. Prove that the midpoint of PQ is the incenter of ABC.">
+<link rel="canonical" href="https://aryanmaths.github.io/problems/gaceta-545.html">
+<meta property="og:title" content="Gaceta RSME 545 solution: A mixtilinear circle and the incenter · Aryan Desai">
+<meta property="og:description" content="Problem 545 of La Gaceta de la RSME, proposed by Miquel Amengual Covas, with a full solution. A circle tangent to the sides AB and AC of triangle ABC at P and Q is internally tangent to the circumcircle of ABC. Prove that the midpoint of PQ is the incenter of ABC.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aryanmaths.github.io/problems/gaceta-545.html">
+<meta property="og:site_name" content="Aryan Desai">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../katex/katex.min.css">
+<link rel="stylesheet" href="../style.css?v=33982336">
+</head>
+<body id="top" class="problem-page">
+<div class="page">
+<header class="topbar">
+  <a class="home" href="../">Aryan Desai</a>
+  <nav><a href="../#solutions" class="on">Solutions</a><a href="../index-of-problems.html">All problems</a><a href="../#proposals">Proposals</a><a href="../#papers">Papers</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav>
+</header>
+<article>
+  <header class="jhead">
+    <p class="eyebrow"><a href="../gaceta.html">La Gaceta de la RSME</a> · Problem 545</p>
+    <h1 class="ptitle1">A mixtilinear circle and the incenter</h1>
+    <p class="lede">Proposed by Miquel Amengual Covas</p>
+  </header>
+  <h2 class="part">Problem</h2>
+  <div class="stmt solo"><p>A circle tangent to the sides <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span></span></span></span> and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">AC</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span></span></span></span> of triangle <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">ABC</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.07153em;">BC</span></span></span></span> at <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">P</span></span></span></span> and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">Q</span></span></span></span> is internally tangent to the circumcircle of <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">ABC</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.07153em;">BC</span></span></span></span>.</span> Prove that the midpoint of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>Q</mi></mrow><annotation encoding="application/x-tex">PQ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">PQ</span></span></span></span> is the incenter of <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">ABC</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.07153em;">BC</span></span></span></span>.</span></p></div>
+  <h2 class="part">Solution</h2>
+  <p><a class="pdfbtn" href="../solutions/gaceta-545.pdf">Read the full solution (PDF)</a></p>
+</article>
+<nav class="pn">
+  <a href="gaceta-544.html">← 544</a>
+  <a href="../gaceta.html#gaceta-545">All La Gaceta de la RSME problems</a>
+  <a href="gaceta-546.html">546 →</a>
+</nav>
+<footer><p>Updated 23 December 2026 · 435 solutions · <a href="#top">Back to top</a></p></footer>
+</div>
+<script src="../site.js?v=c7c346ad" defer></script>
+</body>
+</html>

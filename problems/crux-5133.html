@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crux 5133 solution: A finite point set with a circle property · Aryan Desai</title>
+<meta name="description" content="Problem 5133 of Crux Mathematicorum, proposed by Ziji Hu, with a full solution. Let S be a set of points on a plane with the following properties: (i) S has at least 3 points; (ii) No three points in S are collinear; (iii) If A, B, and C are three distinct points in S, then the circumcenter of △ ABC…">
+<link rel="canonical" href="https://aryanmaths.github.io/problems/crux-5133.html">
+<meta property="og:title" content="Crux 5133 solution: A finite point set with a circle property · Aryan Desai">
+<meta property="og:description" content="Problem 5133 of Crux Mathematicorum, proposed by Ziji Hu, with a full solution. Let S be a set of points on a plane with the following properties: (i) S has at least 3 points; (ii) No three points in S are collinear; (iii) If A, B, and C are three distinct points in S, then the circumcenter of △ ABC…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aryanmaths.github.io/problems/crux-5133.html">
+<meta property="og:site_name" content="Aryan Desai">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../katex/katex.min.css">
+<link rel="stylesheet" href="../style.css?v=33982336">
+</head>
+<body id="top" class="problem-page">
+<div class="page">
+<header class="topbar">
+  <a class="home" href="../">Aryan Desai</a>
+  <nav><a href="../#solutions" class="on">Solutions</a><a href="../index-of-problems.html">All problems</a><a href="../#proposals">Proposals</a><a href="../#papers">Papers</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav>
+</header>
+<article>
+  <header class="jhead">
+    <p class="eyebrow"><a href="../crux.html">Crux Mathematicorum</a> · Problem 5133</p>
+    <h1 class="ptitle1">A finite point set with a circle property</h1>
+    <p class="lede">Proposed by Ziji Hu · Problems · Vol. 52, No. 4</p>
+  </header>
+  <h2 class="part">Problem</h2>
+  <div class="stmt solo"><p>Let <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span></span></span></span> be a set of points on a plane with the following properties: (i) <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span></span></span></span> has at least 3 points; (ii) No three points in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span></span></span></span> are collinear; (iii) If <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span>,</span> <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span></span></span></span>,</span> and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span></span></span></span> are three distinct points in <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span></span></span></span>,</span> then the circumcenter of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">△</mi><mi>A</mi><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">\triangle ABC</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">△</span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.07153em;">BC</span></span></span></span> is in <span class="nw"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span></span></span></span>.</span> Find all such finite sets <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span></span></span></span> or prove that such a set does not exist.</p></div>
+  <h2 class="part">Solution</h2>
+  <p><a class="pdfbtn" href="../solutions/crux-5133.pdf">Read the full solution (PDF)</a></p>
+</article>
+<nav class="pn">
+  <a href="crux-5132.html">← 5132</a>
+  <a href="../crux.html#crux-5133">All Crux Mathematicorum problems</a>
+  <a href="crux-5134.html">5134 →</a>
+</nav>
+<footer><p>Updated 23 December 2026 · 435 solutions · <a href="#top">Back to top</a></p></footer>
+</div>
+<script src="../site.js?v=c7c346ad" defer></script>
+</body>
+</html>
